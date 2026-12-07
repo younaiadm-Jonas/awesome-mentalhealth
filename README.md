@@ -20,6 +20,7 @@ A curated list of anything remotely related to mental health, sorted by alphabet
 
 - [Calm](https://www.calm.com/) - Web & Mobile app that provides guided meditations, sleep stories, breathing programs, and relaxing    music to people experiencing stress and anxiety.
 - [GG OCD](https://ggapps.net/2018/04/11/ggoc-ocd-training-app/) - Improves OCD symptoms by increasing the user's awareness of negative thoughts through short games.
+- [Gennay](https://gennay.com/en/tools) - Free, no-login browser tools for task starting, boundary phrasing, and conversation prep, plus practical guides in 24 languages.
 - [Headspace](https://www.headspace.com/) - Meditation in small bits and pieces.
 - [meQuilibrium](https://mequilibrium.com) - Web & mobile app that harnesses behavioral psychology to build resilience and agility.
 - [Muse brain sensing headband](http://www.choosemuse.com/) - Headband and companion app for mindfulness meditation.
